@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "a898877ba08e18de",
+    "type": "split",
+    "children": [
+      {
+        "id": "f6e347a18491f8cd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ef74a36df9f512b7",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c2d7d5cb4caccb80",
+    "type": "split",
+    "children": [
+      {
+        "id": "9e9b5c64a2751728",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "69f7cdfddcd24f3e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "a49ac5ebfbe60604",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "aeff16e27c764b6d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7d35b033a5a2cedd",
+    "type": "split",
+    "children": [
+      {
+        "id": "3d1181c19842ae92",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3a101d15fa754e88",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "74865be9c902ee17",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "02023e507592b3dd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "e830c2037fee4710",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "fee8e521b16f8af3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "69f7cdfddcd24f3e",
+  "lastOpenFiles": [
+    "90_Агенты/Codex Skills/Codex Skills.md",
+    "90_Агенты/Codex Skills",
+    "_MOC.md",
+    "10_Диалоги/_index.md",
+    "LLM-Wiki/README.md",
+    "_MOC.md.tmp.16460.ddd37ad114c8",
+    "90_Агенты/Аудитор качества.md",
+    "90_Агенты/Аудитор качества.md.tmp.16460.6d8922d1d53c",
+    "90_Агенты/Генератор задач.md",
+    "90_Агенты/Генератор задач.md.tmp.16460.9c3e7e5f7aa5",
+    "90_Агенты/Детектор паттернов.md",
+    "90_Агенты/Детектор паттернов.md.tmp.16460.8b4bd2ab68a9",
+    "90_Агенты/Аналитик воронки.md",
+    "90_Агенты/Аналитик воронки.md.tmp.16460.fdb70d477fb1",
+    "90_Агенты/Аналитик диалогов.md",
+    "90_Агенты/Аналитик диалогов.md.tmp.16460.d2158f2b788c",
+    "90_Агенты",
+    "60_Отчёты/_index.md",
+    "60_Отчёты/_index.md.tmp.16460.bc31d9025bca",
+    "60_Отчёты",
+    "50_Скрипты/_index.md",
+    "40_Задачи/_index.md",
+    "30_Паттерны/_index.md",
+    "20_Воронка/_index.md",
+    "00_Входы/_index.md",
+    "Templates/Отчёт.md",
+    "Templates/Задача.md",
+    "Templates/Паттерн.md",
+    "Templates/Этап.md",
+    "Templates/Диалог.md",
+    "Templates/Заметка.md",
+    "LLM-Wiki/_smoke-test/raw/sources/README.md",
+    "LLM-Wiki/_smoke-test/wiki/dataset-profile.md",
+    "LLM-Wiki/_smoke-test/wiki/methodology.md",
+    "LLM-Wiki/_smoke-test/wiki/audience-map.md",
+    "LLM-Wiki/_smoke-test/wiki/log.md",
+    "Без названия.canvas"
+  ]
+}
