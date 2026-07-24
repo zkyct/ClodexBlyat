@@ -1,12 +1,18 @@
 # По умолчанию не публикуем содержимое личного vault.
 /*
 
-# Версионируем настройки Obsidian и библиотеку skills.
+# Версионируем README, настройки Obsidian и библиотеки skills.
 !/.gitignore
+!/README.md
 !/.obsidian/
-!/.obsidian/**
+!/.obsidian/*
+# UI-состояние Obsidian не публикуем (может содержать пути к личным заметкам).
+/.obsidian/workspace.json
+/.obsidian/workspace-mobile.json
 !/90_Агенты/
-# Содержимое раздела «Агенты» остаётся локальным, кроме библиотеки skills.
+# Содержимое раздела «Агенты» остаётся локальным, кроме библиотек skills.
 /90_Агенты/*
 !/90_Агенты/Codex Skills/
 !/90_Агенты/Codex Skills/**
+!/90_Агенты/Claude Skills/
+!/90_Агенты/Claude Skills/**
