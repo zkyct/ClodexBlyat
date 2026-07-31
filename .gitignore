@@ -14,5 +14,7 @@
 /90_Агенты/*
 !/90_Агенты/Codex Skills/
 !/90_Агенты/Codex Skills/**
+!/90_Агенты/Codex Memory/
+!/90_Агенты/Codex Memory/**
 !/90_Агенты/Claude Skills/
 !/90_Агенты/Claude Skills/**
